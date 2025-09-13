@@ -1,0 +1,4 @@
+python-whois
+sublist3r
+wafw00f
+requests
